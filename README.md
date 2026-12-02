@@ -4,6 +4,8 @@ A 16:9 realtime dashboard for League of Legends ARAM / ARAM Mayhem, designed to 
 
 ## Requirements (Windows 11)
 
+Building from source requires Node.js 20 or later.
+
 - League of Legends installed and running a game (the Live Client API is only available while you are in a match).
 
 ## Install (Windows installer — easiest)
